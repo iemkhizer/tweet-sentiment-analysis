@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large data (Sentiment140 CSV is ~240 MB, over GitHub's 100 MB limit)
+data/*.csv
+data/*.zip
